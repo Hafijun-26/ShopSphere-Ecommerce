@@ -1,6 +1,12 @@
 
 import { useState, useEffect } from 'react'
 import './App.css'
+import headphonesImage from './assets/products/Headphones.jpg'
+import smartwatchImage from './assets/products/smartwatch.jpg'
+import shoesImage from './assets/products/shoes.jpg'
+import bagImage from './assets/products/bag.jpg'
+import sunglassesImage from './assets/products/sunglasses.jpg'
+import speakerImage from './assets/products/speaker.jpg'
 
 function App() {
   const [cart, setCart] = useState(() => {
@@ -59,7 +65,7 @@ function App() {
       id: 1,
       name: 'Wireless Headphones',
       price: 1499,
-      image: '/src/assets/products/headphones.jpg',
+      image: headphonesImage,
       category: 'Electronics',
       description: 'Enjoy your favourite music with these wireless headphones.',
     },
@@ -67,7 +73,7 @@ function App() {
       id: 2,
       name: 'Smart Watch',
       price: 2499,
-      image: '/src/assets/products/smartwatch.jpg',
+      image: smartwatchImage,
       category: 'Electronics',
       description: 'Track your everyday activities with this smart watch.',
     },
@@ -75,7 +81,7 @@ function App() {
       id: 3,
       name: 'Running Shoes',
       price: 1999,
-      image: '/src/assets/products/shoes.jpg',
+      image: shoesImage,
       category: 'Fashion',
       description: 'Comfortable running shoes for everyday use.',
     },
@@ -83,7 +89,7 @@ function App() {
       id: 4,
       name: 'Travel Backpack',
       price: 1299,
-      image: '/src/assets/products/bag.jpg',
+      image: bagImage,
       category: 'Accessories',
       description: 'Carry your everyday essentials in this travel backpack.',
     },
@@ -91,7 +97,7 @@ function App() {
       id: 5,
       name: 'Classic Sunglasses',
       price: 799,
-      image: '/src/assets/products/sunglasses.jpg',
+      image: sunglassesImage,
       category: 'Fashion',
       description: 'Complete your style with these classic sunglasses.',
     },
@@ -99,7 +105,7 @@ function App() {
       id: 6,
       name: 'Bluetooth Speaker',
       price: 1799,
-      image: '/src/assets/products/speaker.jpg',
+      image: speakerImage,
       category: 'Electronics',
       description: 'Enjoy music anywhere with this Bluetooth speaker.',
     },
